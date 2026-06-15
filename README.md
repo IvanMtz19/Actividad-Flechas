@@ -1,4 +1,4 @@
-# Actividad: Funciones Flecha vs. Funciones Tradicionales en JavaScript
+# Actividad: Funciones flecha
 
 **Universidad Autónoma del Carmen** **Facultad de Ingeniería** **Programa Educativo:** Ingeniería en Sistemas Computacionales  
 **Materia:** Desarrollo de Aplicaciones con JavaScript  
